@@ -18,6 +18,7 @@ def main(args):
 
     # split data
     X_train, X_test, y_train, y_test = split_data(df)
+    print(X_test.shape)
 
     # train model
     model = train_model(args.reg_rate, X_train, X_test, y_train, y_test)
@@ -109,7 +110,7 @@ def parse_args():
     parser.add_argument("--training_data", dest='training_data',
                         type=str)
     parser.add_argument("--reg_rate", dest='reg_rate',
-                        type=float, default=0.01)
+                        type=float, default=0.02)
     parser.add_argument("--metrics_output", dest='metrics_output',
                         type=str, default=None)
 
