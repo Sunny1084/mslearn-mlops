@@ -18,6 +18,7 @@ def main(args):
 
     # split data
     X_train, X_test, y_train, y_test = split_data(df)
+    print(X_test.shape)
 
     # train model
     model = train_model(args.reg_rate, X_train, X_test, y_train, y_test)
